@@ -5,6 +5,8 @@ Welcome to the ta4j wiki!
   * [Changelog](Changelog)
   * [Javadoc](https://oss.sonatype.org/service/local/repositories/releases/archive/eu/verdelhan/ta4j/0.3/ta4j-0.3-javadoc.jar/!/index.html)
   * [Technical indicators in ta4j](Technical indicators in ta4j)
+  * Examples
+    * [How to create a time series](http://github.com/mdeverdelhan/ta4j-examples/blob/master/src/main/java/ta4jexamples/loaders/CsvTradesLoader.java)
 
 ### Misc
 
