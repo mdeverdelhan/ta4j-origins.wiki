@@ -8,6 +8,7 @@ Welcome to the ta4j wiki!
   * Examples
     * [Ta4j quickstart](http://github.com/mdeverdelhan/ta4j-examples/blob/master/src/main/java/ta4jexamples/Quickstart.java)
     * How to create a time series: [from trades](http://github.com/mdeverdelhan/ta4j-examples/blob/master/src/main/java/ta4jexamples/loaders/CsvTradesLoader.java) or [from ticks](http://github.com/mdeverdelhan/ta4j-examples/blob/master/src/main/java/ta4jexamples/loaders/CsvTicksLoader.java)
+    * [How to create a CSV from indicators](http://github.com/mdeverdelhan/ta4j-examples/blob/master/src/main/java/ta4jexamples/indicators/IndicatorsToCsv.java)
 
 ### Misc
 
