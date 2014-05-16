@@ -6,10 +6,10 @@ Welcome to the ta4j wiki!
   * [Javadoc](https://oss.sonatype.org/service/local/repositories/releases/archive/eu/verdelhan/ta4j/0.3/ta4j-0.3-javadoc.jar/!/index.html)
   * [Technical indicators in ta4j](Technical indicators in ta4j)
   * Examples
-    * [Ta4j quickstart](http://github.com/mdeverdelhan/ta4j-examples/blob/master/src/main/java/ta4jexamples/Quickstart.java)
-    * How to create a time series: [from trades](http://github.com/mdeverdelhan/ta4j-examples/blob/master/src/main/java/ta4jexamples/loaders/CsvTradesLoader.java) or [from ticks](http://github.com/mdeverdelhan/ta4j-examples/blob/master/src/main/java/ta4jexamples/loaders/CsvTicksLoader.java)
-    * [How to create a CSV from indicators](http://github.com/mdeverdelhan/ta4j-examples/blob/master/src/main/java/ta4jexamples/indicators/IndicatorsToCsv.java)
-    * [How to display time series and indicators with JFreeChart](http://github.com/mdeverdelhan/ta4j-examples/blob/master/src/main/java/ta4jexamples/indicators/IndicatorsToChart.java)
+    * [Ta4j quickstart](http://github.com/mdeverdelhan/ta4j/blob/master/ta4j-examples/src/main/java/ta4jexamples/Quickstart.java)
+    * How to create a time series: [from trades](http://github.com/mdeverdelhan/ta4j/blob/master/ta4j-examples/src/main/java/ta4jexamples/loaders/CsvTradesLoader.java) or [from ticks](http://github.com/mdeverdelhan/ta4j/blob/master/ta4j-examples/src/main/java/ta4jexamples/loaders/CsvTicksLoader.java)
+    * [How to create a CSV from indicators](http://github.com/mdeverdelhan/ta4j/blob/master/ta4j-examples/src/main/java/ta4jexamples/indicators/IndicatorsToCsv.java)
+    * [How to display time series and indicators with JFreeChart](http://github.com/mdeverdelhan/ta4j/blob/master/ta4j-examples/src/main/java/ta4jexamples/indicators/IndicatorsToChart.java)
 
 ### Misc
 
