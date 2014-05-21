@@ -1,6 +1,7 @@
 ### 0.3
 
   * First public release
+  * 100% Pure Java - works on any Java Platform version 6 or later
   * More than 40 technical indicators (Aroon, ATR, moving averages, parabolic SAR, RSI, etc.)
   * A powerful engine for building custom trading strategies
   * Utilities to run and compare strategies
