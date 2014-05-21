@@ -1,3 +1,15 @@
+### 0.4-SNAPSHOT
+
+  * Fixed #2 - Tests failing in JDK8
+  * Added indicators: Mean deviation, Commodity channel index, Percentage price oscillator (tests)
+  * Added distance between indicator and constant
+  * Added opposite strategy
+  * Removed some runners
+  * Added strategy runs on whole series
+  * Refactored slicers
+  * Removed log4j dependency
+  * Added examples
+
 ### 0.3
 
   * First public release
