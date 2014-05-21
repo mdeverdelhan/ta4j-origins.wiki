@@ -14,11 +14,13 @@ Ta4j comes with the following indicators:
  `DirectionalUpIndicator`||
  `HighestValueIndicator`||
  `LowestValueIndicator`||
+ `MeanDeviationIndicator`||
  `StandardDeviationIndicator`||http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:standard_deviation_v
  `TrueRangeIndicator`|TR|
  `AroonDownIndicator`||http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:aroon
  `AroonUpIndicator`||http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:aroon
  `AwesomeOscillatorIndicator`||
+ `CCIIndicator`|CCI|http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:commodity_channel_in
  `PPOIndicator`|PPO|http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:price_oscillators_pp
  `StochasticOscillatorDIndicator`||http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:stochastic_oscillato
  `StochasticOscillatorKIndicator`||http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:stochastic_oscillato
