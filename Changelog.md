@@ -10,7 +10,7 @@
   * Removed log4j dependency
   * Added examples
 
-### 0.3
+### 0.3 (released March 11, 2014)
 
   * First public release
   * 100% Pure Java - works on any Java Platform version 6 or later
