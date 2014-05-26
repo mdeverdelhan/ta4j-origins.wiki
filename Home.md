@@ -24,6 +24,10 @@ Welcome to the ta4j wiki!
 
   * [How to build and run a trading strategy](http://github.com/mdeverdelhan/ta4j/blob/master/ta4j-examples/src/main/java/ta4jexamples/strategies/MovingMomentumStrategy.java) (example with a moving momentum strategy)
 
+##### Analysis
+
+  * [How to display cash flow with JFreeChart](http://github.com/mdeverdelhan/ta4j/blob/master/ta4j-examples/src/main/java/ta4jexamples/analysis/CashFlowToChart.java)
+
 ### Misc
 
 Still not convinced by ta4j? Check out other libs for technical analysis:
