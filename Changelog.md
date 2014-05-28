@@ -1,4 +1,6 @@
-### 0.4-SNAPSHOT
+### 0.5-SNAPSHOT
+
+### 0.4 (released May 28, 2014)
 
   * Fixed #2 - Tests failing in JDK8
   * Added indicators: Mean deviation, Commodity channel index, Percentage price oscillator (tests)
