@@ -1,4 +1,4 @@
-#### Quickstart example
+##### Quickstart example
 
   * [Ta4j quickstart](http://github.com/mdeverdelhan/ta4j/blob/master/ta4j-examples/src/main/java/ta4jexamples/Quickstart.java)
 
