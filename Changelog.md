@@ -1,5 +1,7 @@
 ### 0.5-SNAPSHOT
 
+  * Added examples
+
 ### 0.4 (released May 28, 2014)
 
   * Fixed #2 - Tests failing in JDK8
