@@ -1,6 +1,7 @@
 ### 0.5-SNAPSHOT
 
-  * Added examples
+  * Removed ConstrainedTimeSeries (replaced by .subseries() method)
+  * Added/refactored examples
 
 ### 0.4 (released May 28, 2014)
 
