@@ -1,5 +1,6 @@
 ### 0.5-SNAPSHOT
 
+  * Added more tests
   * Removed ConstrainedTimeSeries (replaced by .subseries() method)
   * Added/refactored examples
 
