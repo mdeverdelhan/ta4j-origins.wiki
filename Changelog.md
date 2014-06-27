@@ -1,7 +1,9 @@
 ### 0.5-SNAPSHOT
 
+  * Removed slicers (replaced by .`split(...)` methods)
+  * Removed runner (replaced by `.run(...)` methods)
   * Added more tests
-  * Removed ConstrainedTimeSeries (replaced by .subseries() method)
+  * Removed ConstrainedTimeSeries (replaced by `.subseries(...)` method)
   * Added/refactored examples
 
 ### 0.4 (released May 28, 2014)
