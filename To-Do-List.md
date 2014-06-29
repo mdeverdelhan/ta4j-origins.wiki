@@ -9,3 +9,4 @@ Features to be added in future versions of ta4j.
   * Adding walk-forward example
   * Using BigDecimals instead of doubles
   * Adding marketing screenshot
+  * Implementing #5 
