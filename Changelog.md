@@ -1,5 +1,7 @@
 ### 0.5-SNAPSHOT
 
+  * Added triple EMA indicator
+  * Added double EMA indicator
   * Removed slicers (replaced by .`split(...)` methods)
   * Removed runner (replaced by `.run(...)` methods)
   * Added more tests
