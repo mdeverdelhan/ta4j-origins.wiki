@@ -1,5 +1,7 @@
 Features to be added in future versions of ta4j.
 
+  * (Re)Adding a 3-arguments split method
+  * Adding a Contributing wiki page
   * Replacing cache with dedicated module
   * Using Guava
   * Logging strategy
