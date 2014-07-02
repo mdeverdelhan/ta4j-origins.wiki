@@ -1,8 +1,9 @@
 ### 0.5-SNAPSHOT
 
+  * Removed evaluators (replaced by `.chooseBest(...)` and `.betterThan(...)` methods)
   * Added triple EMA indicator
   * Added double EMA indicator
-  * Removed slicers (replaced by .`split(...)` methods)
+  * Removed slicers (replaced by `.split(...)` methods)
   * Removed runner (replaced by `.run(...)` methods)
   * Added more tests
   * Removed ConstrainedTimeSeries (replaced by `.subseries(...)` method)
