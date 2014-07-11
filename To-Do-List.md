@@ -1,6 +1,5 @@
 Features to be added in future versions of ta4j.
 
-  * Rename AverageHighLow to Median
   * Add quantile indicator
   * (Re)Adding a 3-arguments split method
   * Adding a Contributing wiki page
