@@ -7,7 +7,6 @@ Features to be added in future versions of ta4j.
   * Logging strategy
   * Linear transaction cost (analysis criterion)
   * Adding indicators viewer example
-  * Adding walk-forward example
   * Using BigDecimals instead of doubles
   * Adding marketing screenshot
   * Implementing #5 
