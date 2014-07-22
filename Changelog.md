@@ -7,7 +7,7 @@
   * Removed runner (replaced by `.run(...)` methods)
   * Added more tests
   * Removed ConstrainedTimeSeries (replaced by `.subseries(...)` methods)
-  * Added/refactored examples (including walk-forward)
+  * Added/refactored examples (including walk-forward and candlestick chart)
 
 ### 0.4 (released May 28, 2014)
 
