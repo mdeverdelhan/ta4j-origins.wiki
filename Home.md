@@ -8,6 +8,10 @@ Welcome to the ta4j wiki!
   * [Usage examples](Usage examples)
   * [To Do List](To Do List)
 
+### Credits
+
+Thank you to [Bastien](http://twitter.com/BBonard) for the promotion pictures.
+
 ### Misc
 
 Still not convinced by ta4j? Check out other libs for technical analysis:
