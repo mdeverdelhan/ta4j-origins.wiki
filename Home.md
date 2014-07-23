@@ -1,5 +1,7 @@
 Welcome to the ta4j wiki!
 
+![Ta4 main chart](./img/ta4j_main_chart.png)
+
 ### Documentation
 
   * [Changelog](Changelog)
