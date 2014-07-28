@@ -9,3 +9,5 @@ Features to be added in future versions of ta4j.
   * Adding indicators viewer example
   * Using BigDecimals instead of doubles
   * Implementing #5 
+  * Removing Decision
+  * Adding a way to calculate transaction costs
