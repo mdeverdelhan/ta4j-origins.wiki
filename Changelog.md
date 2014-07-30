@@ -1,5 +1,6 @@
 ### 0.5-SNAPSHOT
 
+  * Added linear transaction cost (analysis criterion)
   * Removed evaluators (replaced by `.chooseBest(...)` and `.betterThan(...)` methods)
   * Added triple EMA indicator
   * Added double EMA indicator
