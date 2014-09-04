@@ -1,5 +1,6 @@
 ### 0.5-SNAPSHOT
 
+  * Added a maximum value starter strategy
   * Added linear transaction cost (analysis criterion)
   * Removed evaluators (replaced by `.chooseBest(...)` and `.betterThan(...)` methods)
   * Added triple EMA indicator
