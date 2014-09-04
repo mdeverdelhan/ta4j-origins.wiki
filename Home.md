@@ -10,9 +10,17 @@ Welcome to the ta4j wiki!
   * [Usage examples](Usage examples)
   * [To Do List](To Do List)
 
-### Credits
+### Team
 
-Thank you to [Bastien](http://twitter.com/BBonard) for the promotion pictures.
+##### Maintainer / Lead developer
+
+  * [Marc de Verdelhan](http://github.com/mdeverdelhan)
+
+##### Contributors
+
+  * [Bastien Bonard](http://twitter.com/BBonard)
+  * [Daniel Kuan](http://github.com/dkcm)
+
 
 ### Misc
 
@@ -21,9 +29,3 @@ Still not convinced by ta4j? Check out other libs for technical analysis:
   * [ActiveQuant](http://github.com/activequant/aq2o)
   * [TA-lib](http://ta-lib.org/)
   * [JQuantLib](http://www.jquantlib.org/)
-
-##### Internal notes
-
-  * http://central.sonatype.org/pages/ossrh-guide.html
-  * https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide
-  * http://datumedge.blogspot.de/2012/05/publishing-from-github-to-maven-central.html
