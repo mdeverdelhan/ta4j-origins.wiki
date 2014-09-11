@@ -1,3 +1,15 @@
+### Check license headers
+
+```bash
+mvn license:check
+```
+
+### Format license headers
+
+```bash
+mvn license:format
+```
+
 ### Deploy a snapshot
 
 ```bash
