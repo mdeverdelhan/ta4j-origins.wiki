@@ -21,7 +21,7 @@ Welcome to the ta4j wiki!
 
   * [Bastien Bonard](http://twitter.com/BBonard)
   * [Daniel Kuan](http://github.com/dkcm)
-
+  * [Daniel Lindberg](http://github.com/dan-lind)
 
 ### Misc
 
