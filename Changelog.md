@@ -1,5 +1,6 @@
 ### 0.5-SNAPSHOT
 
+  * Semantic improvement for IndicatorOverIndicatorStrategy
   * Fixed #11 - UnknownFormatConversionException when using toString() for 4 strategies 
   * Added a maximum value starter strategy
   * Added linear transaction cost (analysis criterion)
