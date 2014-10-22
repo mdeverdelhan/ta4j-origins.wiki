@@ -1,4 +1,6 @@
-### 0.5-SNAPSHOT
+### 0.6-SNAPSHOT
+
+### 0.5 (released October 22, 2014)
 
   * Switched doubles for BigDecimals in indicators
   * Semantic improvement for IndicatorOverIndicatorStrategy
