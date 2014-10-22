@@ -5,7 +5,7 @@ Welcome to the ta4j wiki!
 ### Documentation
 
   * [Changelog](Changelog)
-  * [Javadoc](https://oss.sonatype.org/service/local/repositories/releases/archive/eu/verdelhan/ta4j/0.4/ta4j-0.4-javadoc.jar/!/index.html)
+  * [Javadoc](https://oss.sonatype.org/service/local/repositories/releases/archive/eu/verdelhan/ta4j/0.5/ta4j-0.5-javadoc.jar/!/index.html)
   * [Technical indicators in ta4j](Technical indicators in ta4j)
   * [Usage examples](Usage examples)
   * [Maven notes](Maven notes)
