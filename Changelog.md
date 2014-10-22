@@ -1,5 +1,6 @@
 ### 0.5-SNAPSHOT
 
+  * Switched doubles for BigDecimals in indicators
   * Semantic improvement for IndicatorOverIndicatorStrategy
   * Fixed #11 - UnknownFormatConversionException when using toString() for 4 strategies 
   * Added a maximum value starter strategy
