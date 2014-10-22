@@ -6,6 +6,5 @@ Features to be added in future versions of ta4j.
   * Using Guava
   * Logging strategy
   * Adding indicators viewer example
-  * Using BigDecimals instead of doubles
   * Implementing #5 
   * Removing Decision
