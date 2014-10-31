@@ -1,5 +1,7 @@
 ### 0.6-SNAPSHOT
 
+  * Fixed #16 - Division by zero in updated WalkForward example
+
 ### 0.5 (released October 22, 2014)
 
   * Switched doubles for BigDecimals in indicators
