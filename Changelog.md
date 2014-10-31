@@ -4,7 +4,7 @@
 
 ### 0.5 (released October 22, 2014)
 
-  * Switched doubles for BigDecimals in indicators
+  * Switched doubles for TADecimals (BigDecimals) in indicators
   * Semantic improvement for IndicatorOverIndicatorStrategy
   * Fixed #11 - UnknownFormatConversionException when using toString() for 4 strategies 
   * Added a maximum value starter strategy
