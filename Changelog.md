@@ -1,5 +1,6 @@
 ### 0.6-SNAPSHOT
 
+  * Removed AssertJ dependency
   * Fixed #16 - Division by zero in updated WalkForward example
 
 ### 0.5 (released October 22, 2014)
