@@ -1,5 +1,7 @@
 ### 0.6-SNAPSHOT
 
+  * Improved performance of some indicators and strategies
+  * Generalized cache to all indicators (#20)
   * Removed AssertJ dependency
   * Fixed #16 - Division by zero in updated WalkForward example
 
