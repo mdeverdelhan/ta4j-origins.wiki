@@ -6,5 +6,4 @@ Features to be added in future versions of ta4j.
   * Logging strategy
   * Adding indicators viewer example
   * Implementing #5
-  * Removing Decision
   * TADecimal performance
