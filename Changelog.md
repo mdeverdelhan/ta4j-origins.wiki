@@ -1,5 +1,6 @@
 ### 0.6-SNAPSHOT
 
+  * Removed `.summarize(...)` methods and `Decision` (analysis)
   * Improved performance of some indicators and strategies
   * Generalized cache to all indicators (#20)
   * Removed AssertJ dependency
