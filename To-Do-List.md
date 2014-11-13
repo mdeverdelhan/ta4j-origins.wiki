@@ -1,9 +1,9 @@
 Features to be added in future versions of ta4j.
 
-  * Add quantile indicator
-  * Adding a Contributing wiki page
-  * Using Guava
+  * Quantile indicator
+  * Maybe Guava
   * Logging strategy
-  * Adding indicators viewer example
-  * Implementing #5
-  * TADecimal performance
+  * Indicators viewer example
+  * Implement #5
+  * TADecimal performance improvements
+  * Moving time series & cache
