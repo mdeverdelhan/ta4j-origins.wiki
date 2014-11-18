@@ -1,5 +1,7 @@
 ### 0.6-SNAPSHOT
 
+  * Added operation type helpers
+  * Added strategy execution traces through SLF4J
   * Removed `.summarize(...)` methods and `Decision` (analysis)
   * Improved performance of some indicators and strategies
   * Generalized cache to all indicators (#20)
