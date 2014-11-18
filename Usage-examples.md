@@ -21,6 +21,10 @@
     * [Example with a 2-period RSI strategy](http://github.com/mdeverdelhan/ta4j/blob/master/ta4j-examples/src/main/java/ta4jexamples/strategies/RSI2Strategy.java)
   * [Walk forward optimization](http://github.com/mdeverdelhan/ta4j/blob/master/ta4j-examples/src/main/java/ta4jexamples/walkforward/WalkForward.java)
 
+##### Logging
+
+  * [How to trace a strategy execution with Logback](http://github.com/mdeverdelhan/ta4j/blob/master/ta4j-examples/src/main/java/ta4jexamples/logging/StrategyExecutionLogging.java)
+
 ##### Analysis
 
   * [How to display the cash flow of a strategy with JFreeChart](http://github.com/mdeverdelhan/ta4j/blob/master/ta4j-examples/src/main/java/ta4jexamples/analysis/CashFlowToChart.java)
