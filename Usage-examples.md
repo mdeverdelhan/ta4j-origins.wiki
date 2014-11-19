@@ -29,3 +29,4 @@
 
   * [How to display the cash flow of a strategy with JFreeChart](http://github.com/mdeverdelhan/ta4j/blob/master/ta4j-examples/src/main/java/ta4jexamples/analysis/CashFlowToChart.java)
   * [Overall trading strategy analysis](http://github.com/mdeverdelhan/ta4j/blob/master/ta4j-examples/src/main/java/ta4jexamples/analysis/StrategyAnalysis.java)
+  * [How to display the buy/sell signals of a strategy with JFreeChart](http://github.com/mdeverdelhan/ta4j/blob/master/ta4j-examples/src/main/java/ta4jexamples/analysis/BuyAndSellSignalsToChart.java)
