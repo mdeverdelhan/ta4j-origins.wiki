@@ -6,3 +6,4 @@ Features to be added in future versions of ta4j.
   * Implement #5
   * TADecimal performance improvements
   * Moving time series & cache
+  * EntryPassFilterStrategy and ExitPassFilterStrategy
