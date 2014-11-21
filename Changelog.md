@@ -1,6 +1,7 @@
 ### 0.6-SNAPSHOT
 
-  * `JustBuyOnceStrategy` and `CombinedBuyAndSellStrategy` replaced by `JustEnterOnceStrategy` and `CombinedEntryAndExitStrategy` respectively
+  * Added entry-pass filter and exit-pass filter strategies
+  * Replaced `JustBuyOnceStrategy` and `CombinedBuyAndSellStrategy` by `JustEnterOnceStrategy` and `CombinedEntryAndExitStrategy` respectively
   * Added examples
   * Added operation type helpers
   * Added strategy execution traces through SLF4J
