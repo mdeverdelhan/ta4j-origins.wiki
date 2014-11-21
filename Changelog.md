@@ -1,5 +1,6 @@
 ### 0.6-SNAPSHOT
 
+  * `JustBuyOnceStrategy` and `CombinedBuyAndSellStrategy` replaced by `JustEnterOnceStrategy` and `CombinedEntryAndExitStrategy` respectively
   * Added examples
   * Added operation type helpers
   * Added strategy execution traces through SLF4J
@@ -22,7 +23,7 @@
   * Removed slicers (replaced by `.split(...)` methods)
   * Removed runner (replaced by `.run(...)` methods)
   * Added more tests
-  * Removed ConstrainedTimeSeries (replaced by `.subseries(...)` methods)
+  * Removed `ConstrainedTimeSeries` (replaced by `.subseries(...)` methods)
   * Added/refactored examples (including walk-forward and candlestick chart)
 
 ### 0.4 (released May 28, 2014)
