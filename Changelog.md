@@ -1,5 +1,6 @@
 ### 0.6-SNAPSHOT
 
+  * Refactored time series and ticks
   * Added entry-pass filter and exit-pass filter strategies
   * Replaced `JustBuyOnceStrategy` and `CombinedBuyAndSellStrategy` by `JustEnterOnceStrategy` and `CombinedEntryAndExitStrategy` respectively
   * Added examples
