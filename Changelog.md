@@ -1,5 +1,6 @@
 ### 0.6-SNAPSHOT
 
+  * Fixed #24 - Error in standard deviation calculation
   * Added moving time series (& cache)
   * Refactored time series and ticks
   * Added entry-pass filter and exit-pass filter strategies
