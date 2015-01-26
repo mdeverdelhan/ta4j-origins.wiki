@@ -3,4 +3,4 @@ Features to be added in future versions of ta4j.
   * [Deploy snapshot automatically](http://xeiam.com/configure-travis-ci-to-deploy-snapshots/)
   * Quantile indicator
   * Indicators viewer example
-  * TADecimal performance improvements
+  * Decimal performance improvements
