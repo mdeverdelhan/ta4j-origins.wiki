@@ -1,5 +1,7 @@
 ### 0.6-SNAPSHOT
 
+  * Added `NaN` to Decimals
+  * Renamed `TADecimal` to `Decimal`
   * Fixed #24 - Error in standard deviation calculation
   * Added moving time series (& cache)
   * Refactored time series and ticks
