@@ -3,7 +3,7 @@
   * Added `NaN` to Decimals
   * Renamed `TADecimal` to `Decimal`
   * Fixed #24 - Error in standard deviation calculation
-  * Added moving time series (& cache)
+  * Added moving time series (& cache: #25)
   * Refactored time series and ticks
   * Added entry-pass filter and exit-pass filter strategies
   * Replaced `JustBuyOnceStrategy` and `CombinedBuyAndSellStrategy` by `JustEnterOnceStrategy` and `CombinedEntryAndExitStrategy` respectively
