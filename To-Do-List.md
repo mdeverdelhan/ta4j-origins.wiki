@@ -4,3 +4,4 @@ Features to be added in future versions of ta4j.
   * Quantile indicator
   * Indicators viewer example
   * Decimal performance improvements
+  * Trading bot example
