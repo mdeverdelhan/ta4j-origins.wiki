@@ -1,4 +1,6 @@
-### 0.6-SNAPSHOT
+### 0.7-SNAPSHOT
+
+### 0.6 (released February 5, 2015)
 
   * Added `NaN` to Decimals
   * Renamed `TADecimal` to `Decimal`
