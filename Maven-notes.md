@@ -27,5 +27,5 @@ mvn release:perform -Darguments=""
 ### Internal notes
 
   * http://central.sonatype.org/pages/ossrh-guide.html
-  * https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide
+  * http://central.sonatype.org/pages/releasing-the-deployment.html
   * http://datumedge.blogspot.de/2012/05/publishing-from-github-to-maven-central.html
