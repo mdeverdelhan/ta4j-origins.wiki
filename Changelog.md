@@ -1,5 +1,7 @@
 ### 0.7-SNAPSHOT
 
+  * Small other API changes
+
 ### 0.6 (released February 5, 2015)
 
   * Added `NaN` to Decimals
