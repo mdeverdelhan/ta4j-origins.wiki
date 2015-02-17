@@ -4,6 +4,7 @@ Features to be added in future versions of ta4j.
   * Quantile indicator
   * Indicators viewer example
   * Decimal performance improvements
+  * Difference indicator
   * Refactor strategies, add rules (as in https://github.com/barnabyg/tsa/tree/master/src/main/java/com/blizzardtec/tsa/rules)
   * Improve documentation
     * User's guide
