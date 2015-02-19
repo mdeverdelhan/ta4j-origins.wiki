@@ -1,5 +1,6 @@
 ### 0.7-SNAPSHOT
 
+  * Added a difference indicator
   * Small other API changes
 
 ### 0.6 (released February 5, 2015)
