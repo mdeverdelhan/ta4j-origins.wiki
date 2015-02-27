@@ -1,5 +1,6 @@
 ### 0.7-SNAPSHOT
 
+  * Refactored trade operations
   * Added a difference indicator
   * Small other API changes
 
