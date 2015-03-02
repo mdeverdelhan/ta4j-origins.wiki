@@ -5,6 +5,7 @@ Features to be added in future versions of ta4j.
   * Indicators viewer example
   * Decimal performance improvements
   * Refactor strategies, add rules (as in https://github.com/barnabyg/tsa/tree/master/src/main/java/com/blizzardtec/tsa/rules)
+  * Rename Operation into Order
   * Improve documentation
     * User's guide
     * Contributor's guide
