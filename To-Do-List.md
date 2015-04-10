@@ -18,3 +18,4 @@ Features to be added in future versions of ta4j.
   * Improve documentation
     * User's guide
     * Contributor's guide
+    * FAQ
