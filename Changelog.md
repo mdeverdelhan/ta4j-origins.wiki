@@ -1,5 +1,13 @@
 ### 0.7-SNAPSHOT
 
+  * Updated examples
+  * Improved analysis criteria (to use actual entry/exit prices instead of close prices)
+  * Added price and amount to `Order`
+  * Added helpers for order creation
+  * Renamed `Operation` to `Order`
+  * Added a record/history of a trading session (`TradingRecord`)
+  * Replaced
+  * Moved the trading logic from strategies to rules
   * Refactored trade operations
   * Added a difference indicator
   * Small other API changes
