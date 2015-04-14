@@ -6,7 +6,6 @@
   * Added helpers for order creation
   * Renamed `Operation` to `Order`
   * Added a record/history of a trading session (`TradingRecord`)
-  * Replaced
   * Moved the trading logic from strategies to rules
   * Refactored trade operations
   * Added a difference indicator
