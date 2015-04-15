@@ -6,7 +6,6 @@ Features to be added in future versions of ta4j.
   * Decimal performance improvements
   * Fix max drawdown criterion
   * Clean mock objects
-  * Refactor strategy/rule traces
   * Add indicator registering system to trading record
   * Improve documentation
     * User's guide
