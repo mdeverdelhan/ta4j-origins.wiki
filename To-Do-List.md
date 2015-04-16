@@ -4,9 +4,9 @@ Features to be added in future versions of ta4j.
   * Quantile indicator
   * Indicators viewer example
   * Decimal performance improvements
-  * Fix max drawdown criterion
+  * Fix/test max drawdown criterion
   * Clean mock objects
-  * Add indicator registering system to trading record
+  * Add indicator registering system to trading record (stop-loss, stop-gain)
   * Improve documentation
     * User's guide
     * Contributor's guide
