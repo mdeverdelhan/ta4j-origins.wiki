@@ -1,3 +1,9 @@
+  * ta4j
+
+    * [Release notes](Release notes)
+    * [Javadoc (Latest release)](https://oss.sonatype.org/service/local/repositories/releases/archive/eu/verdelhan/ta4j/0.6/ta4j-0.6-javadoc.jar/!/index.html)
+    * [Roadmap](Roadmap)
+
   * User's guide
 
     * [Time series and ticks](Time series and ticks)
