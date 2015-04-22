@@ -5,23 +5,19 @@ Welcome to the ta4j wiki!
 ### Documentation
 
   * [Changelog](Changelog)
-  * [Javadoc](https://oss.sonatype.org/service/local/repositories/releases/archive/eu/verdelhan/ta4j/0.6/ta4j-0.6-javadoc.jar/!/index.html)
-  * [Technical indicators in ta4j](Technical indicators in ta4j)
-  * [Usage examples](Usage examples)
-  * [Maven notes](Maven notes)
   * [To Do List](To Do List)
+  * [Javadoc](https://oss.sonatype.org/service/local/repositories/releases/archive/eu/verdelhan/ta4j/0.6/ta4j-0.6-javadoc.jar/!/index.html)
 
-### Team
+  * [Time series and ticks](Time series and ticks)
+  * [Technical indicators in ta4j](Technical indicators in ta4j)
+  * [Trading strategies](Trading strategies)
+  * [Backtesting](Backtesting)
+  * [Analyzing strategies](Analyzing strategies)
+  * [Real trading](Real trading)
 
-##### Maintainer / Lead developer
+  * [Usage examples](Usage examples)
 
-  * [Marc de Verdelhan](http://github.com/mdeverdelhan)
-
-##### Contributors
-
-  * [Bastien Bonard](http://twitter.com/BBonard)
-  * [Daniel Kuan](http://github.com/dkcm)
-  * [Daniel Lindberg](http://github.com/dan-lind)
+  * [Maven notes](Maven notes)
 
 ### Misc
 
