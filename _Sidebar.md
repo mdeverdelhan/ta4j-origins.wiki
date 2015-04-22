@@ -9,5 +9,6 @@
 
     * [Usage examples](Usage examples)
 
-  * Internals
+  * Miscellaneous
+    * [Alternative libraries](Alternative libraries)
     * [Maven notes](Maven notes)
