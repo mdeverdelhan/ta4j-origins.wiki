@@ -9,7 +9,6 @@
     * [Technical indicators](Technical indicators)
     * [Trading strategies](Trading strategies)
     * [Backtesting](Backtesting)
-    * [Analyzing strategies](Analyzing strategies)
     * [Real trading](Real trading)
 
     * [Usage examples](Usage examples)
