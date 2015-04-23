@@ -5,3 +5,7 @@ In financial analysis, backtesting seeks to estimate the performance of a strate
 More on Wikipedia: http://en.wikipedia.org/wiki/Backtesting
 
 TODO
+
+### Analyzing strategies
+
+TODO
