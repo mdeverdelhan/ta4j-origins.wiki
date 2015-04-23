@@ -1,7 +1,6 @@
-Features to be added in future versions of ta4j.
+Here are some features that may be added in future versions of ta4j. OK it's more a TODO list than a real roadmap.
 
   * [Deploy snapshot automatically](http://xeiam.com/configure-travis-ci-to-deploy-snapshots/)
-  * Quantile indicator
   * Indicators viewer example
   * Decimal performance improvements
   * Fix/test max drawdown criterion
@@ -10,4 +9,3 @@ Features to be added in future versions of ta4j.
   * Improve documentation
     * User's guide
     * Contributor's guide
-    * FAQ
