@@ -1,20 +1,27 @@
 Ta4j is an open source Java library for technical analysis. It provides the basic components for creation, evaluation and execution of trading strategies.
 
-##### About technical analysis
+About technical analysis:
+
   * [Wikipedia's article on Technical analysis](http://en.wikipedia.org/wiki/Technical_analysis)
   * [Basics of Technical Analysis](http://www.investopedia.com/university/technical/) (from [Investopedia](http://www.investopedia.com/))
 
 
-### Quick overview
+### Getting started with ta4j
+
+In this quick example we will backtest a trading strategy over a price time series.
 
 At the beginning we just need a time series.
 
 ```java
 // Getting a time series (from any provider: CSV, web service, etc.)
-TimeSeries series = createTimeSeries();
+TimeSeries series = ...;
 ```
 
-#### Using indicators
+See the [dedicated article](Time series and ticks) to learn about time series and to know how you can construct one.
+
+##### Using indicators
+
+We can calculate indicator over this time series, in order to forecast the direction of prices through the study of past market data.
 
 ```java
 // Getting the close price of the ticks
@@ -33,10 +40,11 @@ System.out.println("5-ticks-SMA value at the 42nd index: " + shortSma.getValue(4
 // Getting a longer SMA (e.g. over the 30 last ticks)
 SMAIndicator longSma = new SMAIndicator(closePrice, 30);
 ```
-
-Ta4j includes [more than 40 technical indicators](http://github.com/mdeverdelhan/ta4j/tree/master/ta4j/src/main/java/eu/verdelhan/ta4j/indicators).
+Ta4j includes more than 40 [technical indicators](Technical indicators).
 
 #### Building a trading strategy
+
+Then we have to build our trading strategy. It is made of two trading rule: one for entry, the other for exit.
 
 ```java
 // Buying rules
@@ -56,9 +64,9 @@ Rule sellingRule = new CrossedDownIndicatorRule(shortSma, longSma)
         .or(new StopGainRule(closePrice, Decimal.valueOf("2")));
 ```
 
-See also:  [Algorithmic trading strategies](http://en.wikipedia.org/wiki/Algorithmic_trading#Strategies)
+#### Backtesting/running our juicy strategy
 
-#### Running our juicy strategy
+The backtest step is pretty simple:
 
 ```java
 // Running our juicy trading strategy...
@@ -67,6 +75,8 @@ System.out.println("Number of trades for our strategy: " + tradingRecord.getTrad
 ```
 
 #### Analyzing our results
+
+Here is how we can analyze the results of our backtest:
 
 ```java
 // Getting the cash flow of the resulting trades
