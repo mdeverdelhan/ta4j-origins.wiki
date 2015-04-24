@@ -1,3 +1,6 @@
+Technical indicators are used to analyze short-term price movements and to help identify good entry and exit points for the stock.
+
+
 ## About technical indicators
 
   * [Wikipedia's article on Technical indicators](http://en.wikipedia.org/wiki/Technical_indicator)
