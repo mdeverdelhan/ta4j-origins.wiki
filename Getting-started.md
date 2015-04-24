@@ -19,7 +19,7 @@ TimeSeries series = ...;
 
 See the [dedicated article](Time series and ticks) to learn about time series and to know how you can construct one.
 
-##### Using indicators
+#### Using indicators
 
 We can calculate indicator over this time series, in order to forecast the direction of prices through the study of past market data.
 
