@@ -1,166 +1,173 @@
+## About technical indicators
+
+  * [Wikipedia's article on Technical indicators](http://en.wikipedia.org/wiki/Technical_indicator)
+  * [Investopedia's definition](http://www.investopedia.com/terms/t/technicalindicator.asp)
+  
+
+
 Ta4j comes with the following indicators:
 
-### AverageDirectionalMovementDownIndicator
+##### AverageDirectionalMovementDownIndicator
 
 ADM Up
 
-### AverageDirectionalMovementUpIndicator
+##### AverageDirectionalMovementUpIndicator
 
 ADM Down
 
-### AverageGainIndicator
+##### AverageGainIndicator
 
-### AverageLossIndicator
+##### AverageLossIndicator
 
-### AverageTrueRangeIndicator
+##### AverageTrueRangeIndicator
 
 ATR
 
 About: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:average_true_range_atr
 
-### CrossIndicator
+##### CrossIndicator
 
-### DirectionalDownIndicator
+##### DirectionalDownIndicator
 
-### DirectionalMovementDownIndicator
+##### DirectionalMovementDownIndicator
 
-### DirectionalMovementUpIndicator
+##### DirectionalMovementUpIndicator
 
-### DirectionalUpIndicator
+##### DirectionalUpIndicator
 
-### HighestValueIndicator
+##### HighestValueIndicator
 
-### LowestValueIndicator
+##### LowestValueIndicator
 
-### MeanDeviationIndicator
+##### MeanDeviationIndicator
 
-### StandardDeviationIndicator
+##### StandardDeviationIndicator
 
 About: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:standard_deviation_volatility
 
-### TrueRangeIndicator
+##### TrueRangeIndicator
 
 TR
 
-### AroonDownIndicator
+##### AroonDownIndicator
 
 About: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:aroon
 
-### AroonUpIndicator
+##### AroonUpIndicator
 
 About: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:aroon
 
-### CCIIndicator
+##### CCIIndicator
 
 CCI
 
 About: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:commodity_channel_index_cci
 
-### PPOIndicator
+##### PPOIndicator
 
 PPO
 
 About: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:price_oscillators_ppo
 
-### StochasticOscillatorDIndicator
+##### StochasticOscillatorDIndicator
 
 About: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:stochastic_oscillator_fast_slow_and_full
 
-### StochasticOscillatorKIndicator
+##### StochasticOscillatorKIndicator
 
 About: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:stochastic_oscillator_fast_slow_and_full
 
-### AmountIndicator
+##### AmountIndicator
 
-### AverageHighLowIndicator
+##### AverageHighLowIndicator
 
-### ClosePriceIndicator
+##### ClosePriceIndicator
 
-### ConstantIndicator<T>
+##### ConstantIndicator<T>
 
-### MaxPriceIndicator
+##### MaxPriceIndicator
 
-### MinPriceIndicator
+##### MinPriceIndicator
 
-### OpenPriceIndicator
+##### OpenPriceIndicator
 
-### PreviousPriceIndicator
+##### PreviousPriceIndicator
 
-### PriceVariationIndicator
+##### PriceVariationIndicator
 
-### MultiplierIndicator
+##### MultiplierIndicator
 
-### TradeCountIndicator
+##### TradeCountIndicator
 
-### TypicalPriceIndicator
+##### TypicalPriceIndicator
 
-### VolumeIndicator
+##### VolumeIndicator
 
-### AccelerationDecelerationIndicator
+##### AccelerationDecelerationIndicator
 
-### AverageDirectionalMovementIndicator
+##### AverageDirectionalMovementIndicator
 
-### DirectionalMovementIndicator
+##### DirectionalMovementIndicator
 
-### EMAIndicator
+##### EMAIndicator
 
 EMA
 
 About: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:moving_averages
 
-### MACDIndicator
+##### MACDIndicator
 
 MACD
 
 About: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:moving_average_convergence_divergence_macd
 
-### ParabolicSarIndicator
+##### ParabolicSarIndicator
 
 Parabolic SAR
 
 About: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:parabolic_sar
 
-### ROCIndicator
+##### ROCIndicator
 
 RoC / Momentum
 
 About: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:rate_of_change_roc_and_momentum
 
-### RSIIndicator
+##### RSIIndicator
 
 RSI
 
 About: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:relative_strength_index_rsi
 
-### SMAIndicator
+##### SMAIndicator
 
 SMA
 
 About: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:moving_averages
 
-### WilliamsRIndicator
+##### WilliamsRIndicator
 
 About: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:williams_r
 
-### WMAIndicator
+##### WMAIndicator
 
-### BollingerBandsLowerIndicator
-
-About: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:bollinger_bands
-
-### BollingerBandsMiddleIndicator
+##### BollingerBandsLowerIndicator
 
 About: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:bollinger_bands
 
-### BollingerBandsUpperIndicator
+##### BollingerBandsMiddleIndicator
 
 About: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:bollinger_bands
 
-### AccumulationDistributionIndicator
+##### BollingerBandsUpperIndicator
+
+About: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:bollinger_bands
+
+##### AccumulationDistributionIndicator
 
 About: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:accumulation_distribution_line
 
-### OnBalanceVolumeIndicator
+##### OnBalanceVolumeIndicator
 
 OBV
 
