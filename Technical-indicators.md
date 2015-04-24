@@ -1,7 +1,13 @@
-Technical indicators are used to analyze short-term price movements and to help identify good entry and exit points for the stock.
+Technical indicators are used to analyze short-term price movements and to help identify good entry and exit points for the stock. They provide metrics whose values are derived from a time series or other indicators.
+
+In ta4j, all technical indicators implement the Indicator interface.
+
+### Cache
+
+Some indicators need...
 
 
-## About technical indicators
+### About technical indicators
 
   * [Wikipedia's article on Technical indicators](http://en.wikipedia.org/wiki/Technical_indicator)
   * [Investopedia's definition](http://www.investopedia.com/terms/t/technicalindicator.asp)
