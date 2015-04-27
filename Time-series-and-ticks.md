@@ -27,6 +27,23 @@ TimeSeries series = new TimeSeries("my_2014_series", ticks);
 
 [Those examples](Usage examples#time-series-loading) show how to load time series in order to backtest strategies over them.
 
+For this use case, the TimeSeries class provides helper methods to split the series into sub-series, run a trading strategy, etc.
+
 ### Time series for live trading
 
-TODO
+Live trading involves building a time series for current prices. In this use case you just have to initialize your series with a time interval.
+
+```java
+TimeSeries series = new TimeSeries("my_live_series", Period.days(1));
+```
+
+Then for each tick received from the broker/exchange you have to add it to your series.
+
+```java
+series.addTick(new Tick(DateTime.now(), 105.42, 112.99, 104.01, 111.42, 1337));
+```
+
+In this mode, I strongly advise you to:
+
+  * initialize your series with the last data from the exchange (as it's described above for backtesting). It ensures your trading strategy will get enough data to be relevant.
+  * call the `TimeSeries#setMaximumTickCount(int)` method on your series. It ensures that your memory consumption won't increase infinitely.
