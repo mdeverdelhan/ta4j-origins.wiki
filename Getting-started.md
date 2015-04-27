@@ -97,7 +97,7 @@ AnalysisCriterion vsBuyAndHold = new VersusBuyAndHoldCriterion(new TotalProfitCr
 System.out.println("Our profit vs buy-and-hold profit: " + vsBuyAndHold.calculate(series, tradingRecord));
 ```
 
-Trading strategies can be easily compared according to [a set of analysis criteria](Backtesting#Analyzing strategies).
+Trading strategies can be easily compared according to [a set of analysis criteria](Backtesting#analyzing-strategies).
 
 ### Going further
 
