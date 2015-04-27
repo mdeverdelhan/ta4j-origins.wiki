@@ -9,3 +9,11 @@ A Tick contains aggregated data of a security/commodity during a time period. "A
   * a volume
 
 A Tick is the basic building block of a TimeSeries. Then the time series is used for backtesting or live trading.
+
+### Time series for backtesting
+
+TODO
+
+### Time series for live trading
+
+TODO
