@@ -1,6 +1,15 @@
+A trading strategy is a set of rules designating the conditions that must be met for trade entries and exits to occur.
+
+About trading strategies:
+
+  * [Wikipedia's article on Trading strategy](http://en.wikipedia.org/wiki/Trading_strategy)
+  * [Investopedia's definition](http://www.investopedia.com/terms/t/trading-strategy.asp)
+
+In ta4j a trading strategy is made of trading rules.
+
 ### Trading rules
 
-Trading rules in ta4j are designed according to the [specification pattern](http://en.wikipedia.org/wiki/Specification_pattern). They can be combined and chained together using boolean logic:
+Trading rules are designed according to the [specification pattern](http://en.wikipedia.org/wiki/Specification_pattern). They can be combined and chained together using boolean logic:
 
 ```java
 Rule entryRule = new CrossedUpIndicatorRule(shortSma, longSma)
@@ -15,6 +24,13 @@ Rule exitRule = new CrossedDownIndicatorRule(shortSma, longSma)
     .or(new StopGainRule(closePrice, Decimal.valueOf("2")));
 ```
 
+##### Checking rule condition
+
+Using ta4j, you can check if an entry/exit condition is met by calling the `Rule#isSatisfied(int, TradingRecord)` method. You just have to give:
+
+  * the tick index for which you want to check the condition
+  * the `TradingRecord` object (for rules with a complex logic, i.e. using trading history and previous results)
+
 ### Trading strategies
 
 A trading strategy is just a pair of rules designed to achieve a profitable return over a time series. It is made of an entry rule and an exit rule.
@@ -23,13 +39,11 @@ A trading strategy is just a pair of rules designed to achieve a profitable retu
 Strategy myStrategy = new Strategy(entryRule, exitRule);
 ```
 
-It can be backtested over a time series:
+It can be [backtested](Backtesting) over a time series:
 
 ```java
 TimeSeries series = ...
 TradingRecord tradingRecord = series.run(myStrategy);
 ```
 
-Or used for live trading, as we made in the examples.
-
-See the definition on Wikipedia: http://en.wikipedia.org/wiki/Trading_strategy
+Or used for [live trading](Live trading), as it's done in [the bot examples](Usage examples#trading-bots).
