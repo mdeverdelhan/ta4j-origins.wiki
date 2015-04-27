@@ -47,3 +47,5 @@ In this mode, I strongly advise you to:
 
   * initialize your series with the last data from the exchange (as it's described above for backtesting). It ensures your trading strategy will get enough data to be relevant.
   * call the `TimeSeries#setMaximumTickCount(int)` method on your series. It ensures that your memory consumption won't increase infinitely.
+
+**Warning!** Setting a maximum tick count to the series will turn it into a *moving* time series. In this mode trying to get a removed tick will return the first tick found (i.e. the oldest still in memory). It may involve approximations but only for old ticks.
