@@ -19,7 +19,7 @@ TimeSeries series = ...;
 
 See the [dedicated article](Time series and ticks) to learn about time series and to know how you can construct one.
 
-#### Using indicators
+##### Using indicators
 
 We can calculate indicator over this time series, in order to forecast the direction of prices through the study of past market data.
 
@@ -42,9 +42,9 @@ SMAIndicator longSma = new SMAIndicator(closePrice, 30);
 ```
 Ta4j includes more than 40 [technical indicators](Technical indicators).
 
-#### Building a trading strategy
+##### Building a trading strategy
 
-Then we have to build our trading strategy. It is made of two trading rule: one for entry, the other for exit.
+Then we have to build our trading strategy. It is made of two trading rules: one for entry, the other for exit.
 
 ```java
 // Buying rules
@@ -64,7 +64,9 @@ Rule sellingRule = new CrossedDownIndicatorRule(shortSma, longSma)
         .or(new StopGainRule(closePrice, Decimal.valueOf("2")));
 ```
 
-#### Backtesting/running our juicy strategy
+Ta4j comes with a set of basic [trading rules](Trading strategies) which can be combined using boolean operators.
+
+##### Backtesting/running our juicy strategy
 
 The backtest step is pretty simple:
 
@@ -74,7 +76,7 @@ TradingRecord tradingRecord = series.run(new Strategy(buyingRule, sellingRule));
 System.out.println("Number of trades for our strategy: " + tradingRecord.getTradeCount());
 ```
 
-#### Analyzing our results
+##### Analyzing our results
 
 Here is how we can analyze the results of our backtest:
 
@@ -94,3 +96,9 @@ System.out.println("Reward-risk ratio: " + rewardRiskRatio.calculate(series, tra
 AnalysisCriterion vsBuyAndHold = new VersusBuyAndHoldCriterion(new TotalProfitCriterion());
 System.out.println("Our profit vs buy-and-hold profit: " + vsBuyAndHold.calculate(series, tradingRecord));
 ```
+
+Trading strategies can be easily compared according to [a set of analysis criteria](Backtesting#Analyzing strategies).
+
+### Going further
+
+Ta4j can also be used for [live trading](Live trading) with more complicated [strategies](Trading strategies). Check out the rest of the documentation and [the examples](Usage examples).
