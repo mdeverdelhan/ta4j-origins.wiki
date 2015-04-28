@@ -1,3 +1,5 @@
+These examples demonstrate different aspects of the Ta4j API. Each example can be separately compiled and executed as a Java main program.
+
 ##### Quickstart example
 
   * [Ta4j quickstart](http://github.com/mdeverdelhan/ta4j/blob/master/ta4j-examples/src/main/java/ta4jexamples/Quickstart.java)
