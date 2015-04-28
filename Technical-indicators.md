@@ -1,15 +1,15 @@
-Technical indicators are used to analyze short-term price movements and to help identify good entry and exit points for the stock. They provide metrics whose values are derived from a time series or other indicators.
+Technical indicators (a.k.a. *technicals*) are used to analyze short-term price movements and to help identify good entry and exit points for the stock. They provide metrics whose values are derived from a time series or other indicators.
 
 About technical indicators:
 
   * [Wikipedia's article on Technical indicators](http://en.wikipedia.org/wiki/Technical_indicator)
   * [Investopedia's definition](http://www.investopedia.com/terms/t/technicalindicator.asp)
 
-In ta4j, all technical indicators implement the `Indicator` interface.
+In ta4j, all technical indicators implement the `Indicator` interface. So a list of all the indicators provided can be found [in the Javadoc](https://oss.sonatype.org/service/local/repositories/releases/archive/eu/verdelhan/ta4j/0.6/ta4j-0.6-javadoc.jar/!/eu/verdelhan/ta4j/Indicator.html).
 
-### Title
+### Backtesting indicators
 
-TODO
+Technicals also need to be backtested on historic data to see how effective they would have been to predict future prices. [Some examples](Usage examples#playing-with-indicators) are available in this sense.
 
 ### Caching mechanism
 
