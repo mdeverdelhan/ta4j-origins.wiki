@@ -1,5 +1,6 @@
 ### 0.7-SNAPSHOT
 
+  * Fixed #36 - Missing 'Period timePeriod' in full Tick constructor
   * Updated examples
   * Improved analysis criteria (to use actual entry/exit prices instead of close prices)
   * Added price and amount to `Order`
