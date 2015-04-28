@@ -1,10 +1,15 @@
-Backtesting is the main use case of ta4j.
-
 In financial analysis, backtesting seeks to estimate the performance of a strategy if it had been employed during a past period.
 
-More on Wikipedia: http://en.wikipedia.org/wiki/Backtesting
+About backtesting:
 
-Once you constructed your time series and your trading strategy, you can backtest the strategy by just calling:
+  * [Wikipedia's article on Backtesting](http://en.wikipedia.org/wiki/Backtesting)
+  * [Investopedia's definition](http://www.investopedia.com/terms/b/backtesting.asp)
+
+Backtesting is the main use case of ta4j.
+
+### Running your backtest
+
+Once you constructed [your time series](Time series and ticks) and [your trading strategy](Trading strategies), you can backtest the strategy by just calling:
 
 ```java
 TimeSeries series = ...
@@ -12,7 +17,7 @@ Strategy myStrategy = ...
 TradingRecord tradingRecord = series.run(myStrategy);
 ```
 
-You get a `TradingRecord` object which is the record of the resulting trading session.
+That's it! You get a `TradingRecord` object which is the record of the resulting trading session (basically a list of trades/orders).
 By providing different strategies to the `TimeSeries#run(Strategy)` method, you get different `TradingRecord` objects and you can compare them according to analysis criteria.
 
 ### Analyzing strategies
@@ -32,3 +37,5 @@ If you just want to get the best strategy according to an analysis criterion you
 ```java
 Strategy bestStrategy = criterion.chooseBest(series, Arrays.asList(strategy1, strategy2));
 ```
+
+Ta4j comes with several analysis criteria which are all listed [in the Javadoc](https://oss.sonatype.org/service/local/repositories/releases/archive/eu/verdelhan/ta4j/0.6/ta4j-0.6-javadoc.jar/!/eu/verdelhan/ta4j/AnalysisCriterion.html).
