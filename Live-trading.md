@@ -2,10 +2,8 @@ Ta4j can also be used to build automated trading systems.
 
 About automated trading:
 
-  * http://en.wikipedia.org/wiki/Automated_trading_system
-  * http://en.wikipedia.org/wiki/Algorithmic_trading
-  * http://www.investopedia.com/articles/trading/11/automated-trading-systems.asp
-  * http://www.investopedia.com/terms/a/algorithmictrading.asp
+  * [Wikipedia's article on Automated trading system](http://en.wikipedia.org/wiki/Automated_trading_system) and [Investopedia's definition](http://www.investopedia.com/articles/trading/11/automated-trading-systems.asp)
+  * [Wikipedia's article on Algorithmic trading](http://en.wikipedia.org/wiki/Algorithmic_trading) and [Investopedia's definition](http://www.investopedia.com/terms/a/algorithmictrading.asp)
 
 ##### Moving time series
 
