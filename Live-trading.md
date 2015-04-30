@@ -5,10 +5,25 @@ About automated trading:
   * [Wikipedia's article on Automated trading system](http://en.wikipedia.org/wiki/Automated_trading_system) and [Investopedia's definition](http://www.investopedia.com/articles/trading/11/automated-trading-systems.asp)
   * [Wikipedia's article on Algorithmic trading](http://en.wikipedia.org/wiki/Algorithmic_trading) and [Investopedia's definition](http://www.investopedia.com/terms/a/algorithmictrading.asp)
 
-##### Moving time series
+In order to build an automated trading system (a.k.a. trading bot) you have to think about two states of your program: the initialization phase and the trading phase.
 
-TODO
+### Initialization phase
 
-##### Title
+In the same way than for [backtesting](Backtesting), you have to initialize the system before running it. It involves [creating a time series](Time series and ticks) and [building your trading strategy](Trading strategies).
+
+Even if you will keep your series constantly updated with new ticks, you should initialize it with the most recent ticks the exchange can give you. Thus your strategy will have a more predictable/relevant behavior during the first steps of the trading phase. For instance, let's assume:
+
+  * We have 3 ticks: 5, 10, 30 (close prices)
+  * Your strategy computes a SMA(3)
+
+If you start your trading phase on the 3rd tick:
+
+  * Without initialization: SMA(3) --> 30 / 1 = 30
+  * After your series have been initialized with last ticks: SMA(3) --> (5 + 10 + 30) / 3 = 15
+
+
+`TimeSeries#setMaximumTickCount(int)`
+
+### Trading phase
 
 For instance, in a trading bot, the strategy gives you a "shouldEnter" information, then it's up to you to call the TradingRecord#operate() method with the price you really spent (see this example).
