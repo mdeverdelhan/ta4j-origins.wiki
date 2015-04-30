@@ -13,13 +13,13 @@ In the same way than for [backtesting](Backtesting), you have to initialize the 
 
 Even if you will keep your series constantly updated with new ticks, you should initialize it with the most recent ticks the exchange can give you. Thus your strategy will have a more predictable/relevant behavior during the first steps of the trading phase. For instance, let's assume:
 
-  * We have 3 ticks: 5, 10, 30 (close prices)
-  * Your strategy computes a SMA(3)
+  * We have 3 ticks: `5, 10, 30` (close prices)
+  * Your strategy computes a `SMA(3)`
 
 If you start your trading phase on the 3rd tick:
 
-  * Without initialization: SMA(3) --> 30 / 1 = 30
-  * After your series have been initialized with last ticks: SMA(3) --> (5 + 10 + 30) / 3 = 15
+  * Without initialization: `SMA(3) --> 30 / 1 = 30`
+  * After your series have been initialized with last ticks: `SMA(3) --> (5 + 10 + 30) / 3 = 15`
 
 
 `TimeSeries#setMaximumTickCount(int)`
