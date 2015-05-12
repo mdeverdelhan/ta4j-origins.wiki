@@ -42,4 +42,4 @@ Ta4j comes with several analysis criteria which are all listed [in the Javadoc](
 
 ### Walk-forward optimization
 
-Ta4j allows you to perform a well-known *Walk-forward* optimization. An example can be found [here](Usage examples#trading-strategies)
+Ta4j allows you to perform a well-known *Walk-forward* optimization. An example can be found [here](Usage examples#trading-strategies).
