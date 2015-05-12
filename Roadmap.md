@@ -6,6 +6,4 @@ Here are some features that may be added in future versions of ta4j. OK it's mor
   * Fix/test max drawdown criterion
   * Clean mock objects
   * Add indicator registering system to trading record (stop-loss, stop-gain)
-  * Improve documentation
-    * User's guide
-    * Contributor's guide
+  * Add enter/exit methods to TradingRecord
