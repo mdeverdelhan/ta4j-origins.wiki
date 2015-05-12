@@ -1,5 +1,6 @@
 ### 0.7-SNAPSHOT
 
+  * Improved documentation: user's guide & contributor's guidelines
   * Fixed #37 - Update Tick.toString method
   * Fixed #36 - Missing 'Period timePeriod' in full Tick constructor
   * Updated examples
