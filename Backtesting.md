@@ -39,3 +39,7 @@ Strategy bestStrategy = criterion.chooseBest(series, Arrays.asList(strategy1, st
 ```
 
 Ta4j comes with several analysis criteria which are all listed [in the Javadoc](https://oss.sonatype.org/service/local/repositories/releases/archive/eu/verdelhan/ta4j/0.6/ta4j-0.6-javadoc.jar/!/eu/verdelhan/ta4j/AnalysisCriterion.html).
+
+### Walk-forward optimization
+
+Ta4j allows you to perform a well-known *Walk-forward* optimization. An example can be found [here](Usage examples#trading-strategies)
