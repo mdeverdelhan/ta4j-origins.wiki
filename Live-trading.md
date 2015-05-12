@@ -31,4 +31,30 @@ You just have to call the `TimeSeries#setMaximumTickCount(int)` method.
 
 ### Trading phase
 
-For instance, in a trading bot, the strategy gives you a "shouldEnter" information, then it's up to you to call the TradingRecord#operate() method with the price you really spent (see this example).
+The trading phase itself can be designed as a simple infinite loop in which you wait for a new tick from the broker/exchange before interrogating your strategy.
+
+```java
+Tick newTick = // Get the exchange new tick here...;
+series.addTick(newTick);
+```
+
+Since you are using a moving time series you always run your strategy on this new tick: the tick index is always `series.getEnd()`.
+
+```java
+int endIndex = series.getEnd();
+if (strategy.shouldEnter(endIndex)) {
+    if (tradingRecord.getCurrentTrade().isNew()) {
+        // Entering...
+        tradingRecord.operate(endIndex, newTick.getClosePrice(), Decimal.TEN);
+    }
+} else if (strategy.shouldExit(endIndex)) {
+    if (tradingRecord.getCurrentTrade().isOpened()) {
+        // Exiting...
+        tradingRecord.operate(endIndex, newTick.getClosePrice(), Decimal.TEN);
+    }
+}
+```
+
+Note that the strategy gives you a *you-should-enter* information, then it's up to you to call the `TradingRecord#operate()` method with the price you really spent. It's also justified by the fact that you may not follow your strategy on any signal; this way you can take external events into account.
+
+This documentation has also [live trading engine examples](Usage examples#trading-bots).
