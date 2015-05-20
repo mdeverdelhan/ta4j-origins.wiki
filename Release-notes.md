@@ -1,5 +1,6 @@
 ### 0.7-SNAPSHOT
 
+  * Fixed #35 - Fix max drawdown criterion
   * Improved documentation: user's guide & contributor's guidelines
   * Fixed #37 - Update Tick.toString method
   * Fixed #36 - Missing 'Period timePeriod' in full Tick constructor
