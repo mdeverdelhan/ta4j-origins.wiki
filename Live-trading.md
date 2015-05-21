@@ -43,18 +43,14 @@ Since you use a moving (see above) time series, you run your strategy on this ne
 ```java
 int endIndex = series.getEnd();
 if (strategy.shouldEnter(endIndex)) {
-    if (tradingRecord.getCurrentTrade().isNew()) {
-        // Entering...
-        tradingRecord.operate(endIndex, newTick.getClosePrice(), Decimal.TEN);
-    }
+    // Entering...
+    tradingRecord.enter(endIndex, newTick.getClosePrice(), Decimal.TEN);
 } else if (strategy.shouldExit(endIndex)) {
-    if (tradingRecord.getCurrentTrade().isOpened()) {
-        // Exiting...
-        tradingRecord.operate(endIndex, newTick.getClosePrice(), Decimal.TEN);
-    }
+    // Exiting...
+    tradingRecord.exit(endIndex, newTick.getClosePrice(), Decimal.TEN);
 }
 ```
 
-Note that the strategy gives you a *you-should-enter* information, then it's up to you to call the `TradingRecord#operate()` method with the price you really spent. It's justified by the fact that you may not follow your strategy on any signal; this way you can take external events into account.
+Note that the strategy gives you a *you-should-enter* information, then it's up to you to call the `TradingRecord#enter()`/`TradingRecord#exit()` methods with the price you really spent. It's justified by the fact that you may not follow your strategy on any signal; this way you can take external events into account.
 
 This documentation has also [live trading engine examples](Usage examples#trading-bots).
