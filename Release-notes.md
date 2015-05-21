@@ -1,4 +1,6 @@
-### 0.7-SNAPSHOT
+### 0.8-SNAPSHOT
+
+### 0.7 (released May 21, 2015)
 
   * Fixed #35 - Fix max drawdown criterion
   * Improved documentation: user's guide & contributor's guidelines
