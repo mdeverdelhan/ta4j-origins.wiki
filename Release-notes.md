@@ -1,5 +1,11 @@
 ### 0.8-SNAPSHOT
 
+  * Added Chaikin Money Flow indicator
+  * Improved volume indicator
+  * Added Close Location Value indicator
+  * Added Positive Volume Index and Negative Volume Index indicators
+  * Added zero-lag EMA indicator
+
 ### 0.7 (released May 21, 2015)
 
   * Fixed #35 - Fix max drawdown criterion
