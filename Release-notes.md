@@ -1,5 +1,6 @@
 ### 0.8-SNAPSHOT
 
+  * Fixed #39 - Possible update for TimeSeries.run()
   * Added Chaikin Money Flow indicator
   * Improved volume indicator
   * Added Close Location Value indicator
