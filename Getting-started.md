@@ -25,7 +25,7 @@ We can calculate indicator over this time series, in order to forecast the direc
 
 ```java
 // Getting the close price of the ticks
-double firstClosePrice = series.getTick(0).getClosePrice();
+Decimal firstClosePrice = series.getTick(0).getClosePrice();
 System.out.println("First close price: " + firstClosePrice.toDouble());
 // Or within an indicator:
 ClosePriceIndicator closePrice = new ClosePriceIndicator(series);
