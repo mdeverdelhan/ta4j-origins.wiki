@@ -1,5 +1,6 @@
 ### 0.8-SNAPSHOT
 
+  * Updated Bollinger Bands (variable multiplier, see #53) 
   * Fixed #39 - Possible update for TimeSeries.run()
   * Added Chaikin Money Flow indicator
   * Improved volume indicator
