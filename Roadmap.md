@@ -5,3 +5,4 @@ Here are some features that may be added in future versions of ta4j. OK it's mor
   * Decimal performance improvements
   * Clean mock objects
   * Add indicator registering system to trading record (stop-loss, stop-gain)
+  * Way to clear the cache
