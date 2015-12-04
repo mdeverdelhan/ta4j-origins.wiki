@@ -1,5 +1,6 @@
 ### 0.8-SNAPSHOT
 
+  * Added Hull Moving Average indicator
   * Added Simple Linear Regression indicator 
   * Updated Bollinger Bands (variable multiplier, see #53) 
   * Fixed #39 - Possible update for TimeSeries.run()
