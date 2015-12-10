@@ -9,3 +9,10 @@ Here are some features that may be added in future versions of ta4j. OK it's mor
   * Add integer arguments to Decimal methods
 
   * Add more indicators 
+    * Ichimoku clouds: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:ichimoku_cloud
+    * KAMA: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:kaufman_s_adaptive_moving_average
+    * Keltner channels: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:keltner_channels
+    * Pivot points: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:pivot_points
+    * Coppock curve: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:coppock_curve
+    * Zigzag: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:zigzag
+    * Some of this list: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators
