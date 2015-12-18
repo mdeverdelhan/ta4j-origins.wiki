@@ -1,5 +1,12 @@
 ### 0.8-SNAPSHOT
 
+  * Added candle indicators:
+    * Real body
+    * Upper shadow
+    * Lower shadow
+    * Doji
+    * 3 black crows
+  * Added absolute indicator
   * Added Hull Moving Average indicator
   * Added Simple Linear Regression indicator 
   * Updated Bollinger Bands (variable multiplier, see #53) 
