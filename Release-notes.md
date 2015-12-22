@@ -6,6 +6,9 @@
     * Lower shadow
     * Doji
     * 3 black crows
+    * 3 white soldiers
+    * Bullish Harami, Bearish Harami
+    * Bullish Engulfing, Bearish Engulfing
   * Added absolute indicator
   * Added Hull Moving Average indicator
   * Added Simple Linear Regression indicator 
