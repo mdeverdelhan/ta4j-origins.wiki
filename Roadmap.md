@@ -16,5 +16,3 @@ Here are some features that may be added in future versions of ta4j. OK it's mor
     * Coppock curve: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:coppock_curve
     * Zigzag: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:zigzag
     * Some of this list: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators
-    * Three black crows: https://en.wikipedia.org/wiki/Three_Black_Crows
-    * Three white soldiers: https://en.wikipedia.org/wiki/Three_white_soldiers
