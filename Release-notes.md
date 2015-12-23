@@ -1,5 +1,7 @@
 ### 0.8-SNAPSHOT
 
+  * Added Coppock Curve indicator
+  * Added sum indicator
   * Added candle indicators:
     * Real body
     * Upper shadow
