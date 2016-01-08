@@ -1,5 +1,6 @@
 ### 0.8-SNAPSHOT
 
+  * Added a trailing stop-loss indicator
   * Added Coppock Curve indicator
   * Added sum indicator
   * Added candle indicators:
