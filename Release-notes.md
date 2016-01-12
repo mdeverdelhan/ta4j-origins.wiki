@@ -1,5 +1,6 @@
 ### 0.8-SNAPSHOT
 
+  * Added Ulcer index indicator
   * Added a trailing stop-loss indicator
   * Added Coppock Curve indicator
   * Added sum indicator
