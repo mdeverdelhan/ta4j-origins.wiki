@@ -10,7 +10,6 @@ Here are some features that may be added in future versions of ta4j. OK it's mor
 
   * Add more indicators 
     * MVWAP: http://www.investopedia.com/articles/trading/11/trading-with-vwap-mvwap.asp
-    * Ulcer index: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:ulcer_index
     * HPI: http://www.metastock.com/customer/resources/taaz/?c=3&p=61
     * Ichimoku clouds: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:ichimoku_cloud
     * KAMA: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:kaufman_s_adaptive_moving_average
