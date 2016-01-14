@@ -1,5 +1,7 @@
 ### 0.8-SNAPSHOT
 
+  * Added Keltner channel indicators
+  * Fixed EMA indicator
   * Added Ulcer index indicator
   * Added a trailing stop-loss indicator
   * Added Coppock Curve indicator
