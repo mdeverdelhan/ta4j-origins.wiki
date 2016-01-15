@@ -13,7 +13,6 @@ Here are some features that may be added in future versions of ta4j. OK it's mor
     * HPI: http://www.metastock.com/customer/resources/taaz/?c=3&p=61
     * Ichimoku clouds: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:ichimoku_cloud
     * KAMA: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:kaufman_s_adaptive_moving_average
-    * Keltner channels: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:keltner_channels
     * Pivot points: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:pivot_points
     * Zigzag: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:zigzag
     * Some of this list: http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators
