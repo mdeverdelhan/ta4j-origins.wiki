@@ -1,5 +1,6 @@
 ### 0.8-SNAPSHOT
 
+  * Added Bollinger BandWidth indicator
   * Added Keltner channel indicators
   * Fixed EMA indicator
   * Added Ulcer index indicator
