@@ -3,7 +3,7 @@
   * Added Bollinger BandWidth and %B indicator
   * Added Keltner channel indicators
   * Fixed EMA indicator
-  * Added Ulcer index and Mass index indicators
+  * Added Ulcer Index and Mass Index indicators
   * Added a trailing stop-loss indicator
   * Added Coppock Curve indicator
   * Added sum indicator
