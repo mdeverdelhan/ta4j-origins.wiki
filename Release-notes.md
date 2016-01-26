@@ -1,5 +1,12 @@
 ### 0.8-SNAPSHOT
 
+  * Added statistical indicators:
+    * Simple linear regression
+    * Correlation coefficient
+    * Variance
+    * Covariance
+    * Standard error
+  * Moved standard deviation
   * Added Bollinger BandWidth and %B indicator
   * Added Keltner channel indicators
   * Fixed EMA indicator
@@ -18,7 +25,6 @@
     * Bullish Engulfing, Bearish Engulfing
   * Added absolute indicator
   * Added Hull Moving Average indicator
-  * Added Simple Linear Regression indicator 
   * Updated Bollinger Bands (variable multiplier, see #53) 
   * Fixed #39 - Possible update for TimeSeries.run()
   * Added Chaikin Money Flow indicator
