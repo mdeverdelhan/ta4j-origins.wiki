@@ -1,5 +1,6 @@
 ### 0.8-SNAPSHOT
 
+  * Added Detrended Price Oscillator
   * Added statistical indicators:
     * Simple linear regression
     * Correlation coefficient
