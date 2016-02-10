@@ -1,6 +1,7 @@
 ### 0.8-SNAPSHOT
 
   * Added Detrended Price Oscillator
+  * Added Ichimoku clouds indicators
   * Added statistical indicators:
     * Simple linear regression
     * Correlation coefficient
