@@ -1,5 +1,6 @@
 ### 0.8-SNAPSHOT
 
+  * Added KAMA indicator
   * Added Detrended Price Oscillator
   * Added Ichimoku clouds indicators
   * Added statistical indicators:
