@@ -1,5 +1,7 @@
 ### 0.8-SNAPSHOT
 
+  * Improved Decimal performances
+  * Added Fisher indicator
   * Added KAMA indicator
   * Added Detrended Price Oscillator
   * Added Ichimoku clouds indicators
