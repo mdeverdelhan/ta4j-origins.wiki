@@ -5,12 +5,7 @@
   * Added KAMA indicator
   * Added Detrended Price Oscillator
   * Added Ichimoku clouds indicators
-  * Added statistical indicators:
-    * Simple linear regression
-    * Correlation coefficient
-    * Variance
-    * Covariance
-    * Standard error
+  * Added statistical indicators: Simple linear regression, Correlation coefficient, Variance, Covariance, Standard error
   * Moved standard deviation
   * Added Bollinger BandWidth and %B indicator
   * Added Keltner channel indicators
@@ -19,15 +14,7 @@
   * Added a trailing stop-loss indicator
   * Added Coppock Curve indicator
   * Added sum indicator
-  * Added candle indicators:
-    * Real body
-    * Upper shadow
-    * Lower shadow
-    * Doji
-    * 3 black crows
-    * 3 white soldiers
-    * Bullish Harami, Bearish Harami
-    * Bullish Engulfing, Bearish Engulfing
+  * Added candle indicators: Real body, Upper/Lower shadow, Doji, 3 black crows, 3 white soldiers, Bullish/Bearish Harami, Bullish/Bearish Engulfing
   * Added absolute indicator
   * Added Hull Moving Average indicator
   * Updated Bollinger Bands (variable multiplier, see #53) 
