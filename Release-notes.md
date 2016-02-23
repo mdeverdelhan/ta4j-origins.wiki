@@ -1,5 +1,6 @@
 ### 0.8-SNAPSHOT
 
+  * Added Chandelier exit indicators
   * Improved Decimal performances
   * Added Fisher indicator
   * Added KAMA indicator
