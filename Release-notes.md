@@ -1,5 +1,6 @@
 ### 0.8-SNAPSHOT
 
+  * Fixed #74 - Question on backtesting strategies with indicators calculated with enough ticks
   * Added Chande Momentum Oscillator indicator
   * Added cumulated losses/gains indicators
   * Added Range Action Verification Index indicator
