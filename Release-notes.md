@@ -1,4 +1,7 @@
-### 0.8-SNAPSHOT
+### 0.9-SNAPSHOT
+
+
+### 0.8 (released February 25, 2016)
 
   * Fixed StackOverflowErrors on recursive indicators (see #60 and #68)
   * Fixed #74 - Question on backtesting strategies with indicators calculated with enough ticks
