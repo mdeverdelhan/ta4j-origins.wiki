@@ -1,5 +1,6 @@
 ### 0.8-SNAPSHOT
 
+  * Fixed StackOverflowErrors on recursive indicators (see #60 and #68)
   * Fixed #74 - Question on backtesting strategies with indicators calculated with enough ticks
   * Added Chande Momentum Oscillator indicator
   * Added cumulated losses/gains indicators
