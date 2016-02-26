@@ -8,6 +8,7 @@
   * Added Chande Momentum Oscillator indicator
   * Added cumulated losses/gains indicators
   * Added Range Action Verification Index indicator
+  * Added MVWAP indicator
   * Added VWAP indicator
   * Added Chandelier exit indicators
   * Improved Decimal performances
