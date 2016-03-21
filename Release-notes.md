@@ -1,5 +1,6 @@
 ### 0.9-SNAPSHOT
 
+  * Improved performance for Williams %R indicator
   * Moved mock indicators to regular scope (renamed in Fixed*Indicator)
 
 ### 0.8 (released February 25, 2016)
