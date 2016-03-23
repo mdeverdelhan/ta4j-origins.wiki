@@ -5,7 +5,7 @@ About technical indicators:
   * [Wikipedia's article on Technical indicators](http://en.wikipedia.org/wiki/Technical_indicator)
   * [Investopedia's definition](http://www.investopedia.com/terms/t/technicalindicator.asp)
 
-In ta4j, all technical indicators implement the `Indicator` interface. So a list of all the indicators provided can be found [in the Javadoc](https://oss.sonatype.org/service/local/repositories/releases/archive/eu/verdelhan/ta4j/0.6/ta4j-0.6-javadoc.jar/!/eu/verdelhan/ta4j/Indicator.html).
+In ta4j, all technical indicators implement the `Indicator` interface. So a list of all the indicators provided can be found [in the Javadoc](https://oss.sonatype.org/service/local/repositories/releases/archive/eu/verdelhan/ta4j/0.8/ta4j-0.8-javadoc.jar/!/eu/verdelhan/ta4j/Indicator.html).
 
 ### Backtesting indicators
 
