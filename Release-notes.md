@@ -1,5 +1,6 @@
 ### 0.9-SNAPSHOT
 
+  * Added Random Walk Index (high/low) indicators
   * Improved performance for Williams %R indicator
   * Moved mock indicators to regular scope (renamed in Fixed*Indicator)
 
