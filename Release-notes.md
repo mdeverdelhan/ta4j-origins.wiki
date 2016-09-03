@@ -1,5 +1,6 @@
 ### 0.9-SNAPSHOT
 
+  * Fixed #105 - Strange calculation with Ichimoku Indicator
   * Added Random Walk Index (high/low) indicators
   * Improved performance for Williams %R indicator
   * Moved mock indicators to regular scope (renamed in Fixed*Indicator)
