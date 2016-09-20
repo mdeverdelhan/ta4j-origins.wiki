@@ -1,5 +1,7 @@
 ### 0.9-SNAPSHOT
 
+  * Fixed #102 - RSIIndicator returns NaN when rsi == 100
+  * Added periodical growth rate indicator
   * Fixed #105 - Strange calculation with Ichimoku Indicator
   * Added Random Walk Index (high/low) indicators
   * Improved performance for Williams %R indicator
