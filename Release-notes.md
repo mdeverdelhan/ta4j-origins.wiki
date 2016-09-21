@@ -1,5 +1,8 @@
 ### 0.9-SNAPSHOT
 
+  * Fixed #81 - Tick uses Period of 24H when it possibly means 1 Day
+  * Fixed #80 - TimeSeries always iterates over all the data
+  * Removed the `timePeriod` field in time series
   * Fixed #102 - RSIIndicator returns NaN when rsi == 100
   * Added periodical growth rate indicator
   * Fixed #105 - Strange calculation with Ichimoku Indicator
