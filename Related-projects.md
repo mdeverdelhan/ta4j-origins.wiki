@@ -25,7 +25,8 @@ This section contains applications which make use of ta4j:
 | Name | Description | Link |
 | --- | --- | --- |
 |MyOpenTrader|Trading-engine which connects to the Interactive Brokers API|[Link](http://myopentrader.org/)|
-|the-turbine|Set of server-side components that perform automated technical analysis on stocks|[GitHub](https://github.com/the-james-burton/the-turbine)|
+|the-turbine|Set of server-side components that perform automated technical analysis on stocks|[GitHub](https://github.com/the-james-burton/the-turbine)
+|samurai|A GUI and workbench for testing and developing strategies|[GitHub](https://github.com/sirolf2009/samurai)|
 
 
 Please edit this list or drop a note in the issues tracker if you want to add other projects.
