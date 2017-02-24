@@ -1,5 +1,6 @@
 ### 0.9-SNAPSHOT
 
+  * Fixed examples
   * Fixed #81 - Tick uses Period of 24H when it possibly means 1 Day
   * Fixed #80 - TimeSeries always iterates over all the data
   * Removed the `timePeriod` field in time series
