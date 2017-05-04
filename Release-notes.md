@@ -1,5 +1,6 @@
 ### 0.9-SNAPSHOT
 
+  * Added stochastic RSI indicator
   * Added smoothed RSI indicator
   * Fixed examples
   * Fixed #81 - Tick uses Period of 24H when it possibly means 1 Day
