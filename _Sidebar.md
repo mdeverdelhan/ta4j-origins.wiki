@@ -13,6 +13,6 @@
     * [Usage examples](Usage%20examples)
 
   * **Miscellaneous**
-* [Related projects](Related%20projects)
+    * [Related projects](Related%20projects)
     * [Alternative libraries](Alternative%20libraries)
     * [Maven notes](Maven%20notes)
