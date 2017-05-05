@@ -4,15 +4,15 @@
     * [Roadmap](Roadmap)
 
   * **User's guide**
-    * [Getting started](Getting started)
-    * [Time series and ticks](Time series and ticks)
-    * [Technical indicators](Technical indicators)
-    * [Trading strategies](Trading strategies)
+    * [Getting started](Getting%20started)
+    * [Time series and ticks](Time%20series%20and%20ticks)
+    * [Technical indicators](Technical%20indicators)
+    * [Trading strategies](Trading%20strategies)
     * [Backtesting](Backtesting)
-    * [Live trading](Live trading)
-    * [Usage examples](Usage examples)
+    * [Live trading](Live%20trading)
+    * [Usage examples](Usage%20examples)
 
   * **Miscellaneous**
-* [Related projects](Related projects)
-    * [Alternative libraries](Alternative libraries)
-    * [Maven notes](Maven notes)
+* [Related projects](Related%20projects)
+    * [Alternative libraries](Alternative%20libraries)
+    * [Maven notes](Maven%20notes)
