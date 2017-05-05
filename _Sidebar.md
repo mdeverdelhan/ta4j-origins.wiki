@@ -1,5 +1,5 @@
   * **Ta4j**
-    * [Release notes](Release notes)
+    * [Release notes](Release%20notes)
     * [Javadoc (Latest release)](https://oss.sonatype.org/service/local/repositories/releases/archive/eu/verdelhan/ta4j/0.8/ta4j-0.8-javadoc.jar/!/index.html)
     * [Roadmap](Roadmap)
 
