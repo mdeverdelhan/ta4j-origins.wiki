@@ -1,5 +1,6 @@
 ### 0.9-SNAPSHOT
 
+  * Fixed #120 - ZLEMAIndicator StackOverflowError
   * Added stochastic RSI indicator
   * Added smoothed RSI indicator
   * Fixed examples
