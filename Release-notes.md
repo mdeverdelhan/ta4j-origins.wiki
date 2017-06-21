@@ -1,5 +1,7 @@
 ### 0.9-SNAPSHOT
 
+  * Removed dependency to Joda-time
+  * Dropped Java 6 and Java 7 compatibility
   * Fixed #120 - ZLEMAIndicator StackOverflowError
   * Added stochastic RSI indicator
   * Added smoothed RSI indicator
