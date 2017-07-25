@@ -25,7 +25,7 @@ List<Tick> ticks = Arrays.asList(
 TimeSeries series = new TimeSeries("my_2014_series", ticks);
 ```
 
-[Those examples](Usage examples#time-series-loading) show how to load time series in order to backtest strategies over them.
+[Those examples](./Usage%20examples#time-series-loading) show how to load time series in order to backtest strategies over them.
 
 For this use case, the TimeSeries class provides helper methods to split the series into sub-series, run a trading strategy, etc.
 
