@@ -17,7 +17,7 @@ At the beginning we just need a time series.
 TimeSeries series = ...;
 ```
 
-See the [dedicated article](Time series and ticks) to learn about time series and to know how you can construct one.
+See the [dedicated article](../Time%20series%20and%20ticks) to learn about time series and to know how you can construct one.
 
 ##### Using indicators
 
@@ -40,7 +40,7 @@ System.out.println("5-ticks-SMA value at the 42nd index: " + shortSma.getValue(4
 // Getting a longer SMA (e.g. over the 30 last ticks)
 SMAIndicator longSma = new SMAIndicator(closePrice, 30);
 ```
-Ta4j includes more than 40 [technical indicators](Technical indicators).
+Ta4j includes more than 40 [technical indicators](../Technical%20indicators).
 
 ##### Building a trading strategy
 
@@ -64,7 +64,7 @@ Rule sellingRule = new CrossedDownIndicatorRule(shortSma, longSma)
         .or(new StopGainRule(closePrice, Decimal.valueOf("2")));
 ```
 
-Ta4j comes with a set of basic [trading rules](Trading strategies) which can be combined using boolean operators.
+Ta4j comes with a set of basic [trading rules](../Trading%20strategies) which can be combined using boolean operators.
 
 ##### Backtesting/running our juicy strategy
 
@@ -97,8 +97,8 @@ AnalysisCriterion vsBuyAndHold = new VersusBuyAndHoldCriterion(new TotalProfitCr
 System.out.println("Our profit vs buy-and-hold profit: " + vsBuyAndHold.calculate(series, tradingRecord));
 ```
 
-Trading strategies can be easily compared according to [a set of analysis criteria](Backtesting#analyzing-strategies).
+Trading strategies can be easily compared according to [a set of analysis criteria](../Backtesting#analyzing-strategies).
 
 ### Going further
 
-Ta4j can also be used for [live trading](Live trading) with more complicated [strategies](Trading strategies). Check out the rest of the documentation and [the examples](Usage examples).
+Ta4j can also be used for [live trading](../Live%20trading) with more complicated [strategies](../Trading%20strategies). Check out the rest of the documentation and [the examples](../Usage%20examples).
