@@ -9,7 +9,7 @@ In order to build an automated trading system (a.k.a. trading bot) you have to t
 
 ### Initialization phase
 
-In the same way than for [backtesting](Backtesting), you have to initialize the system before running it. It involves having [created your time series][Time series and ticks] and [built your trading strategy][Trading strategies] before.
+In the same way than for [backtesting](Backtesting), you have to initialize the system before running it. It involves having [[created your time series|Time series and ticks]] and [[built your trading strategy|Trading strategies]] before.
 
 Even if you will keep your series constantly updated with new ticks, you should initialize it with the most recent ticks the exchange can give you. Thus your strategy will have a more predictable/relevant behavior during the first steps of the trading phase. For instance, let's assume:
 
