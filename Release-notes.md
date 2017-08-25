@@ -1,5 +1,6 @@
 ### 0.9-SNAPSHOT
 
+  * Fixed #153, #170 - Updated StopGainRule and StopLossRule for short trades
   * Removed dependency to Joda-time
   * Dropped Java 6 and Java 7 compatibility
   * Fixed #120 - ZLEMAIndicator StackOverflowError
