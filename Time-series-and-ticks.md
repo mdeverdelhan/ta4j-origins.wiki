@@ -11,7 +11,7 @@ A `Tick` contains aggregated data of a security/commodity during a time period. 
 A Tick is the basic building block of a TimeSeries. Then the time series is used for backtesting or live trading.
 
 > The `Tick` object in TA4J is also commonly referred to as `Bar`.    
-> For more discussion of this naming difference see issue [#139](https://github.com/mdeverdelhan/ta4j/issues/139)
+> For more discussion of this naming difference see issue [#139](https://github.com/mdeverdelhan/ta4j/issues/139).
 
 ### Time series for backtesting
 
