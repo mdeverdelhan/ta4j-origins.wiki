@@ -1,5 +1,7 @@
 ### 0.9-SNAPSHOT
 
+  * Fixed #162 - Added amount field into Tick constructor
+  * Fixed #183 - addTrade bad calculation
   * Fixed #153, #170 - Updated StopGainRule and StopLossRule for short trades
   * Removed dependency to Joda-time
   * Dropped Java 6 and Java 7 compatibility
