@@ -1,1 +1,1 @@
-Ta4j documentation (2014 - 2016)
+Ta4j documentation (2014 - 2017)
