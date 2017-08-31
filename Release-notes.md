@@ -1,5 +1,6 @@
 ### 0.9-SNAPSHOT
 
+  * Added PreviousValueIndicator
   * Fixed #162 - Added amount field into Tick constructor
   * Fixed #183 - addTrade bad calculation
   * Fixed #153, #170 - Updated StopGainRule and StopLossRule for short trades
