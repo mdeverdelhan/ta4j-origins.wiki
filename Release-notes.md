@@ -1,5 +1,6 @@
 ### 0.9-SNAPSHOT
 
+  * Reordered indicators
   * Added PreviousValueIndicator
   * Fixed #162 - Added amount field into Tick constructor
   * Fixed #183 - addTrade bad calculation
