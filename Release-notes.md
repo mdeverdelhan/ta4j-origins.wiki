@@ -1,5 +1,7 @@
 ### 0.9-SNAPSHOT
 
+  * Added interfaces for some API basic objects
+  * Cleaned whole API
   * Reordered indicators
   * Added PreviousValueIndicator
   * Fixed #162 - Added amount field into Tick constructor
