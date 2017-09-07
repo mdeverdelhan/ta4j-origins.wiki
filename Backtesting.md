@@ -13,8 +13,10 @@ Once you constructed [your time series](Time series and ticks) and [your trading
 
 ```java
 TimeSeries series = ...
+TimeSeriesManager seriesManager = new TimeSeriesManager(series);
 Strategy myStrategy = ...
-TradingRecord tradingRecord = series.run(myStrategy);
+
+TradingRecord tradingRecord = seriesManager.run(myStrategy);
 ```
 
 That's it! You get a `TradingRecord` object which is the record of the resulting trading session (basically a list of trades/orders).
@@ -35,11 +37,12 @@ criterion.calculate(series, record2); // Returns the result for strategy2
 If you just want to get the best strategy according to an analysis criterion you just have to call:
 
 ```java
-Strategy bestStrategy = criterion.chooseBest(series, Arrays.asList(strategy1, strategy2));
+TimeSeriesManager seriesManager = new TimeSeriesManager(series);
+Strategy bestStrategy = criterion.chooseBest(seriesManager, Arrays.asList(strategy1, strategy2));
 ```
 
 Ta4j comes with several analysis criteria which are all listed [in the Javadoc](https://oss.sonatype.org/service/local/repositories/releases/archive/eu/verdelhan/ta4j/0.6/ta4j-0.6-javadoc.jar/!/eu/verdelhan/ta4j/AnalysisCriterion.html).
 
 ### Walk-forward optimization
 
-Ta4j allows you to perform a well-known *Walk-forward* optimization. An example can be found [here](Usage examples#trading-strategies).
+Ta4j allows you to perform a well-known *Walk-forward* optimization. An example can be found [here](./Usage%20examples#trading-strategies).
