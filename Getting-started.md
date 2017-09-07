@@ -62,9 +62,11 @@ Rule buyingRule = new CrossedUpIndicatorRule(shortSma, longSma)
 Rule sellingRule = new CrossedDownIndicatorRule(shortSma, longSma)
         .or(new StopLossRule(closePrice, Decimal.valueOf("3")))
         .or(new StopGainRule(closePrice, Decimal.valueOf("2")));
+
+Strategy strategy = new BaseStrategy(buyingRule, sellingRule);
 ```
 
-Ta4j comes with a set of basic [trading rules](./Trading%20strategies) which can be combined using boolean operators.
+Ta4j comes with a set of basic [[trading rules|Trading strategies]] which can be combined using boolean operators.
 
 ##### Backtesting/running our juicy strategy
 
@@ -72,7 +74,8 @@ The backtest step is pretty simple:
 
 ```java
 // Running our juicy trading strategy...
-TradingRecord tradingRecord = series.run(new Strategy(buyingRule, sellingRule));
+TimeSeriesManager manager = new TimeSeriesManager(series);
+TradingRecord tradingRecord = manager.run(strategy);
 System.out.println("Number of trades for our strategy: " + tradingRecord.getTradeCount());
 ```
 
@@ -97,8 +100,8 @@ AnalysisCriterion vsBuyAndHold = new VersusBuyAndHoldCriterion(new TotalProfitCr
 System.out.println("Our profit vs buy-and-hold profit: " + vsBuyAndHold.calculate(series, tradingRecord));
 ```
 
-Trading strategies can be easily compared according to [a set of analysis criteria](./Backtesting#analyzing-strategies).
+Trading strategies can be easily compared according to [[a set of analysis criteria|Backtesting#analyzing-strategies]].
 
 ### Going further
 
-Ta4j can also be used for [live trading](./Live%20trading) with more complicated [strategies](./Trading%20strategies). Check out the rest of the documentation and [the examples](./Usage%20examples).
+Ta4j can also be used for [[live trading]] with more complicated [[strategies|Trading strategies]]. Check out the rest of the documentation and [[the examples|Usage examples]].
