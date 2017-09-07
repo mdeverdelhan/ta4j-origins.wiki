@@ -1,4 +1,6 @@
-### 0.9-SNAPSHOT
+### 0.10-SNAPSHOT
+
+### 0.9 (released September 7, 2017)
 
   * Added interfaces for some API basic objects
   * Cleaned whole API
