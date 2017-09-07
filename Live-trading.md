@@ -38,10 +38,10 @@ Tick newTick = // Get the exchange new tick here...;
 series.addTick(newTick);
 ```
 
-Since you use a moving (see above) time series, you run your strategy on this new tick: the tick index is always `series.getEnd()`.
+Since you use a moving (see above) time series, you run your strategy on this new tick: the tick index is always `series.getEndIndex()`.
 
 ```java
-int endIndex = series.getEnd();
+int endIndex = series.getEndIndex();
 if (strategy.shouldEnter(endIndex)) {
     // Entering...
     tradingRecord.enter(endIndex, newTick.getClosePrice(), Decimal.TEN);
@@ -53,4 +53,4 @@ if (strategy.shouldEnter(endIndex)) {
 
 Note that the strategy gives you a *you-should-enter* information, then it's up to you to call the `TradingRecord#enter()`/`TradingRecord#exit()` methods with the price you really spent. It's justified by the fact that you may not follow your strategy on any signal; this way you can take external events into account.
 
-This documentation has also [[live trading engine examples|Usage examples#trading-bots]].
+This documentation has also [[live trading engine examples|./Usage%20examples#trading-bots]].
