@@ -40,7 +40,7 @@ System.out.println("5-ticks-SMA value at the 42nd index: " + shortSma.getValue(4
 // Getting a longer SMA (e.g. over the 30 last ticks)
 SMAIndicator longSma = new SMAIndicator(closePrice, 30);
 ```
-Ta4j includes more than 40 [technical indicators](./Technical%20indicators).
+Ta4j includes more than 100 [[technical indicators]].
 
 ##### Building a trading strategy
 
