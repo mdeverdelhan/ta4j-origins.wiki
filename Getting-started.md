@@ -17,7 +17,7 @@ At the beginning we just need a time series.
 TimeSeries series = ...;
 ```
 
-See the [dedicated article](./Time%20series%20and%20ticks) to learn about time series and to know how you can construct one.
+See the [[dedicated article|Time series and ticks]] to learn about time series and to know how you can construct one.
 
 ##### Using indicators
 
