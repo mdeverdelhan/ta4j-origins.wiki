@@ -36,14 +36,16 @@ Using ta4j, you can check if an entry/exit condition is met by calling the `Rule
 A trading strategy is just a pair of rules designed to achieve a profitable return over a time series. It is made of an entry rule and an exit rule.
 
 ```java
-Strategy myStrategy = new Strategy(entryRule, exitRule);
+Strategy myStrategy = new BaseStrategy(entryRule, exitRule);
 ```
 
 It can be [backtested](Backtesting) over a time series:
 
 ```java
 TimeSeries series = ...
-TradingRecord tradingRecord = series.run(myStrategy);
+TimeSeriesManager seriesManager = new TimeSeriesManager(series);
+
+TradingRecord tradingRecord = seriesManager.run(myStrategy);
 ```
 
 Or used for [live trading](Live trading), as it's done in [the bot examples](Usage examples#trading-bots).
