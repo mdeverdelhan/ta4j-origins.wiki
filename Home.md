@@ -1,2 +1,3 @@
-# this project was dropped (for details see #192). The new community can be found [here](https://github.com/ta4j/ta4j)
+**Welcome to the ta4j wiki**! Use the sidebar on the right. If you're not sure what to look at, why not take a look at [the Getting started page](Getting%20started)?
 
+![Ta4 main chart](wiki/img/ta4j_main_chart.png)
